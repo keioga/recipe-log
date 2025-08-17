@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>料理ログ</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <h1>🍳 料理ログ</h1>
+  <form id="recipeForm">
+    <input type="text" id="title" placeholder="料理名" required />
+    <input type="date" id="date" required />
+    <textarea id="memo" placeholder="メモ・感想"></textarea>
+    <button type="submit">保存</button>
+  </form>
+  <ul id="logList"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
